@@ -25,7 +25,7 @@
                 <div class="collapse navbar-collapse" id="contenidoMenu" >
                     <ul class="navbar-nav me-auto">
                        <li class="nav-item"> 
-                        <a href="#" class="nav-link">nosotros</a>
+                        <a href="nosotros.html" class="nav-link">nosotros</a>
                        </li>
                        <li class="nav-item dropdown"> 
                         <a href="#"
@@ -57,7 +57,7 @@
                         </ul>
                        </li>
                        <li class="nav-item"> 
-                        <a href="#" class="nav-link">contactos</a>
+                        <a href="contacto.html" class="nav-link">contactos</a>
                        </li>
                     </ul> 
                     <!-- formulario e busqueda-->
@@ -77,6 +77,41 @@
             </div>
         </nav>
     </header>
+     <div class="contenedor">
+
+         <div class="form-container">
+             <h2>Dejanos un mensaje</h2>
+             <form>
+                 <label for="nombre">Nombre</label>
+                 <input class="frominput"  type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                 
+                 <label for="email">Correo electrónico</label>
+                 <input class="frominput" type="email" id="email" name="email" placeholder="tu@email.com" required>
+                 
+                 <label for="telefono">Teléfono</label>
+                 <input class="frominput" type="tel" id="telefono" name="telefono" placeholder="Ej: 2611234567" required>
+                 
+                  <label for="msn">Mensaje</label>
+                <textarea class="boxtext" name="mensaje" id="msn" placeholder="Escribi tu mensaje"></textarea>   
+
+                 <button class="botonsubmit" type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+        </form>
+         <footer class="container mt-5 ">
+        <div class="row border-top py-5 justify-content-between">
+            <div class="col-auto">
+                <h3 class="lead">TecnoMDZ.com</h3>
+                <a href="nosotros.html" class="link-primary">Nosotros</a>
+                <a href="index.html" class="link-primary">Home</a>
+            </div>
+            <div class="col-auto" >
+                <a href="#" class="btn btn-link">Subir en Página</a>
+            </div>
+        </div> 
+        
+    </footer>
      <script src="/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
